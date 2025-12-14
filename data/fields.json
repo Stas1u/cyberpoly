@@ -1,0 +1,274 @@
+[
+    {
+        "name": "START",
+        "type": "start",
+        "url": "start.png"
+    },
+    {
+        "name": "Cloudflare",
+        "type": "building",
+        "color": "brown",
+        "payment": 60,
+        "rent": 20,
+        "url": "field.png"
+    },
+    {
+        "name": "Zasoby bezpieczeństw",
+        "type": "card",
+        "url": "zasoby_bezp.png"
+    },
+    {
+        "name": "Malverbytes",
+        "type": "building",
+        "color": "brown",
+        "payment": 60,
+        "rent": 20,
+        "url": "building.png"
+    },
+    {
+        "name": "Podatek (-200$)",
+        "type": "tax",
+        "payment": 200,
+        "url": "tax.png"
+    },
+    {
+        "name": "Cloudflare CDN Hub",
+        "type": "multi",
+        "payment": 200,
+        "url": "cloudflare.png"
+    },
+    {
+        "name": "Avast",
+        "type": "building",
+        "color": "blue",
+        "payment": 100,
+        "rent": 50,
+        "url": "building.png"
+    },
+    {
+        "name": "Zdarzenia sieciowe",
+        "type": "card",
+        "url": "network_events.png"
+    },
+    {
+        "name": "ESET",
+        "type": "building",
+        "color": "blue",
+        "payment": 100,
+        "rent": 50,
+        "url": "building.png"
+    },
+    {
+        "name": "F5 Networks",
+        "type": "building",
+        "color": "blue",
+        "payment": 120,
+        "rent": 60,
+        "url": "building.png"
+    },
+    {
+        "name": "Izolacja systemowa",
+        "type": "prison",
+        "url": "prison.png"
+    },
+    {
+        "name": "Fortinet",
+        "type": "building",
+        "color": "pink",
+        "payment": 140,
+        "rent": 70,
+        "url": "building.png"
+    },
+    {
+        "name": "Zasoby bezpieczeństw",
+        "type": "card",
+        "url": "zasoby_bezp_rot.png"
+    },
+    {
+        "name": "Splunk",
+        "type": "building",
+        "color": "pink",
+        "payment": 140,
+        "rent": 70,
+        "url": "building.png"
+    },
+    {
+        "name": "Palo Alto Networks",
+        "type": "building",
+        "color": "pink",
+        "payment": 160,
+        "rent": 80,
+        "url": "building.png"
+    },
+    {
+        "name": "Akamai Edge Node",
+        "type": "multi",
+        "payment": 200,
+        "url": "akamai.png"
+    },
+    {
+        "name": "Tenable",
+        "type": "building",
+        "color": "orange",
+        "payment": 180,
+        "rent": 90,
+        "url": "building.png"
+    },
+    {
+        "name": "Zdarzenia sieciowe",
+        "type": "card",
+        "url": "network_events_rot.png"
+    },
+    {
+        "name": "Rapid7",
+        "type": "building",
+        "color": "orange",
+        "payment": 180,
+        "rent": 90,
+        "url": "building.png"
+    },
+    {
+        "name": "CrowdStrike",
+        "type": "building",
+        "color": "orange",
+        "payment": 200,
+        "rent": 100,
+        "url": "building.png"
+    },
+    {
+        "name": "Open-Source projekt",
+        "type": "chill",
+        "url": "chill.png"
+    },
+    {
+        "name": "DarkTrace",
+        "type": "building",
+        "color": "red",
+        "payment": 220,
+        "rent": 110,
+        "url": "building.png"
+    },
+    {
+        "name": "Zdarzenia sieciowe",
+        "type": "card",
+        "url": "network_events_rot_2.png"
+    },
+    {
+        "name": "Check Point",
+        "type": "building",
+        "color": "red",
+        "payment": 220,
+        "rent": 110,
+        "url": "building.png"
+    },
+    {
+        "name": "Cisco Secure",
+        "type": "building",
+        "color": "red",
+        "payment": 240,
+        "rent": 120,
+        "url": "building.png"
+    },
+    {
+        "name": "Azure Global Network",
+        "type": "multi",
+        "payment": 200,
+        "url": "azure_global_network.png"
+    },
+    {
+        "name": "Kaspersky",
+        "type": "building",
+        "color": "yellow",
+        "payment": 260,
+        "rent": 130,
+        "url": "building.png"
+    },
+    {
+        "name": "Bitdefender",
+        "type": "building",
+        "color": "yellow",
+        "payment": 260,
+        "rent": 130,
+        "url": "building.png"
+    },
+    {
+        "name": "Zasoby bezpieczeństw",
+        "type": "card",
+        "url": "zasoby_bezp_rot_2.png"
+    },
+    {
+        "name": "Microsoft Defender",
+        "type": "building",
+        "color": "yellow",
+        "payment": 280,
+        "rent": 140,
+        "url": "building.png"
+    },
+    {
+        "name": "Kontrola bezpieczeństwa",
+        "type": "prison_go_to",
+        "url": "prison_go_to.png"
+    },
+    {
+        "name": "IBM Security",
+        "type": "building",
+        "color": "green",
+        "payment": 300,
+        "rent": 150,
+        "url": "building.png"
+    },
+    {
+        "name": "Google Cloud Security",
+        "type": "building",
+        "color": "green",
+        "payment": 300,
+        "rent": 150,
+        "url": "building.png"
+    },
+    {
+        "name": "Zasoby bezpieczeństw",
+        "type": "card",
+        "url": "zasoby_bezp_rot_3.png"
+    },
+    {
+        "name": "AWS Security",
+        "type": "building",
+        "color": "brown",
+        "payment": 320,
+        "rent": 160,
+        "url": "building.png"
+    },
+    {
+        "name": "AWS CloudFront Node",
+        "type": "multi",
+        "payment": 200,
+        "url": "aws_cloudfront.png"
+    },
+    {
+        "name": "Zdarzenia sieciowe",
+        "type": "card",
+        "url": "network_events_rot_3.png"
+    },
+    {
+        "name": "Akamai Technologies",
+        "type": "building",
+        "color": "violet",
+        "payment": 350,
+        "rent": 180,
+        "url": "building.png"
+    },
+    {
+        "name": "Podatek (-100$)",
+        "type": "tax",
+        "payment": 100,
+        "url": "tax.png"
+    },
+    {
+        "name": "Oracle Security",
+        "type": "building",
+        "color": "violet",
+        "payment": 400,
+        "rent": 200,
+        "url": "building.png"
+    }
+]

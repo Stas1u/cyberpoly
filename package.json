@@ -1,0 +1,25 @@
+{
+  "name": "cyberpoly",
+  "version": "1.0.0",
+  "description": "",
+  "main": "electron.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "electron": "^39.2.4",
+    "floating-vue": "^5.2.2",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.2",
+    "electron-builder": "^26.0.12",
+    "vite": "^7.2.6"
+  }
+}
